@@ -5,9 +5,14 @@ const puppeteer = require('puppeteer');
 
 const rootDir = __dirname;
 const isSpanish = process.argv.includes('-es') || process.argv.includes('--es');
-const inputPath = path.join(rootDir, isSpanish ? 'cv-es.html' : 'cv.html');
+const positionalArgs = process.argv.slice(2).filter((argument) => !argument.startsWith('-'));
+const defaultInputName = isSpanish ? 'cv-es.html' : 'cv.html';
+const inputName = positionalArgs[0] || defaultInputName;
+const parsedInputName = path.parse(inputName);
+const outputName = positionalArgs[1] || path.join(parsedInputName.dir, `${parsedInputName.name}.pdf`);
+const inputPath = path.resolve(rootDir, inputName);
 const printCssPath = path.join(rootDir, 'print.css');
-const outputPath = path.join(rootDir, isSpanish ? 'cv-es.pdf' : 'cv.pdf');
+const outputPath = path.resolve(rootDir, outputName);
 
 function assertFileExists(filePath, label) {
   if (!fs.existsSync(filePath)) {
@@ -18,6 +23,14 @@ function assertFileExists(filePath, label) {
 async function main() {
   assertFileExists(inputPath, 'Input HTML');
   assertFileExists(printCssPath, 'Print CSS');
+
+  if (path.extname(inputPath).toLowerCase() !== '.html') {
+    throw new Error(`PDF input must be an HTML file: ${inputPath}`);
+  }
+
+  if (path.extname(outputPath).toLowerCase() !== '.pdf') {
+    throw new Error(`PDF output must use the .pdf extension: ${outputPath}`);
+  }
 
   const browser = await puppeteer.launch({
     headless: 'new',

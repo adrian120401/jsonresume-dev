@@ -83,6 +83,28 @@ The output is `cv-es.html`. In addition to using the content from `resume-es.jso
 
 The generated HTML files are standalone and can be opened directly in a browser.
 
+### Generate HTML from a custom resume file
+
+To maintain multiple resume variants—for example, one for backend roles and another for frontend roles—pass the JSON filename to the generic command:
+
+```bash
+npm run html:file -- resume-backend.json
+```
+
+When the input follows the `resume-*.json` convention, the output uses the corresponding `cv-*.html` name. The example above generates `cv-backend.html`.
+
+You can also specify an explicit output filename as the second argument:
+
+```bash
+npm run html:file -- candidate.json custom-resume.html
+```
+
+To apply the built-in Spanish localization for section titles and month names, add `--es`:
+
+```bash
+npm run html:file -- resume-backend-es.json cv-backend-es.html --es
+```
+
 ## Generate PDF
 
 The PDF is generated from an existing HTML file. You must therefore run the HTML command for the same language first.
@@ -107,6 +129,22 @@ The output is `cv-es.pdf`.
 
 If you run a PDF command without generating its HTML first, the process will fail with an error indicating that the input file is missing.
 
+### Generate PDF from a custom HTML file
+
+Pass the corresponding HTML filename to the generic PDF command:
+
+```bash
+npm run pdf:file -- cv-backend.html
+```
+
+This generates `cv-backend.pdf`. To choose a different output filename, provide it as the second argument:
+
+```bash
+npm run pdf:file -- custom-resume.html jhon-doe-backend.pdf
+```
+
+Each resume variant is generated independently, so you can repeat these commands for as many JSON files and roles as needed.
+
 ## Customize the appearance
 
 The base HTML appearance comes from the `jsonresume-theme-architects-portfolio` package. To replace the theme or change how the web version is generated, review `export-html.js` and the corresponding dependency in `package.json`.
@@ -129,8 +167,10 @@ Technical export settings such as the A4 format, margins, viewport, and transfor
 | --- | --- | --- |
 | `npm run html` | `resume.json` | `cv.html` |
 | `npm run html:es` | `resume-es.json` | `cv-es.html` |
+| `npm run html:file -- resume-name.json` | Custom JSON file | Inferred or explicitly named HTML file |
 | `npm run pdf` | `cv.html` + `print.css` | `cv.pdf` |
 | `npm run pdf:es` | `cv-es.html` + `print.css` | `cv-es.pdf` |
+| `npm run pdf:file -- cv-name.html` | Custom HTML + `print.css` | Inferred or explicitly named PDF file |
 
 ## Publish the resume with GitHub Pages
 
@@ -313,6 +353,28 @@ El resultado será `cv-es.html`. Además del contenido de `resume-es.json`, este
 
 Los archivos HTML generados son independientes y se pueden abrir directamente en un navegador.
 
+### Generar HTML desde un currículum personalizado
+
+Para mantener múltiples variantes del currículum —por ejemplo, una para roles backend y otra para frontend— pasa el nombre del archivo JSON al comando genérico:
+
+```bash
+npm run html:file -- resume-backend.json
+```
+
+Cuando la entrada sigue la convención `resume-*.json`, la salida utiliza el nombre correspondiente `cv-*.html`. El ejemplo anterior genera `cv-backend.html`.
+
+También puedes indicar un nombre de salida explícito como segundo argumento:
+
+```bash
+npm run html:file -- candidate.json custom-resume.html
+```
+
+Para aplicar la localización incorporada de títulos y meses al español, agrega `--es`:
+
+```bash
+npm run html:file -- resume-backend-es.json cv-backend-es.html --es
+```
+
 ## Generar el PDF
 
 El PDF se genera desde el HTML existente. Por este motivo, primero debes ejecutar el comando HTML del mismo idioma.
@@ -337,6 +399,22 @@ El resultado será `cv-es.pdf`.
 
 Si se ejecuta un comando PDF sin haber generado antes su HTML, el proceso terminará con un error indicando que falta el archivo de entrada.
 
+### Generar PDF desde un HTML personalizado
+
+Pasa el nombre del archivo HTML correspondiente al comando genérico de PDF:
+
+```bash
+npm run pdf:file -- cv-backend.html
+```
+
+Esto genera `cv-backend.pdf`. Para elegir otro nombre de salida, indícalo como segundo argumento:
+
+```bash
+npm run pdf:file -- custom-resume.html jhon-doe-backend.pdf
+```
+
+Cada variante se genera de forma independiente, por lo que puedes repetir estos comandos para tantos archivos JSON y roles como necesites.
+
 ## Personalizar la apariencia
 
 La apariencia base del HTML proviene del paquete `jsonresume-theme-architects-portfolio`. Para cambiar el tema utilizado o modificar la generación web, revisa `export-html.js` y la dependencia correspondiente en `package.json`.
@@ -359,8 +437,10 @@ Los parámetros técnicos de la exportación, como el formato A4, los márgenes,
 | --- | --- | --- |
 | `npm run html` | `resume.json` | `cv.html` |
 | `npm run html:es` | `resume-es.json` | `cv-es.html` |
+| `npm run html:file -- resume-name.json` | Archivo JSON personalizado | HTML inferido o nombrado explícitamente |
 | `npm run pdf` | `cv.html` + `print.css` | `cv.pdf` |
 | `npm run pdf:es` | `cv-es.html` + `print.css` | `cv-es.pdf` |
+| `npm run pdf:file -- cv-name.html` | HTML personalizado + `print.css` | PDF inferido o nombrado explícitamente |
 
 ## Publicar el CV en GitHub Pages
 

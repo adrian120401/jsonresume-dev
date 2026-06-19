@@ -2,8 +2,10 @@
     "scripts": {
         "pdf": "node export-pdf.js",
         "pdf:es": "node export-pdf.js -es",
+        "pdf:file": "node export-pdf.js",
         "html": "node export-html.js",
-        "html:es": "node export-html.js -es"
+        "html:es": "node export-html.js -es",
+        "html:file": "node export-html.js"
     },
     "dependencies": {
         "jsonresume-theme-architects-portfolio": "^1.1.3",
