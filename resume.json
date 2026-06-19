@@ -1,0 +1,304 @@
+{
+  "basics": {
+    "name": "Jhon Doe",
+    "label": "Senior Full Stack Engineer & Technical Lead",
+    "image": "",
+    "email": "jhon.doe@example.com",
+    "phone": "+1 202-555-0147",
+    "url": "https://johndoe.example.com",
+    "summary": "Senior Full Stack Engineer with 8+ years of experience designing and scaling SaaS platforms, cloud-native services, and cross-platform applications. Proven track record leading engineering teams, modernizing legacy systems, and delivering products used by more than 100,000 customers. Strong expertise in TypeScript, React, Node.js, Java, Spring Boot, PostgreSQL, AWS, distributed systems, and CI/CD. Focused on pragmatic architecture, measurable product outcomes, and building high-performing engineering cultures.",
+    "location": {
+      "city": "Austin",
+      "countryCode": "US",
+      "region": "Texas"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "jhon-doe-engineer",
+        "url": "https://www.linkedin.com/in/jhon-doe-engineer-example"
+      },
+      {
+        "network": "GitHub",
+        "username": "jhondoe-example",
+        "url": "https://github.com/jhondoe-example"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Northstar Labs",
+      "position": "Technical Lead",
+      "url": "https://northstar-labs.example.com",
+      "startDate": "2023-08-01",
+      "summary": "Technical leadership for a B2B SaaS platform that automates operations, billing, and analytics for mid-market companies.",
+      "highlights": [
+        "Led a cross-functional team of 9 engineers delivering platform capabilities used by 120,000+ monthly active users.",
+        "Architected a migration from a Node.js monolith to domain-oriented services, reducing average deployment time from 70 minutes to 12 minutes.",
+        "Optimized PostgreSQL queries and introduced Redis caching, cutting p95 API latency by 58% across the highest-traffic workflows.",
+        "Established automated quality gates and progressive delivery with GitHub Actions and AWS, increasing deployment frequency from weekly to daily.",
+        "Mentored 5 engineers through architecture reviews and growth plans, supporting 3 promotions while improving team delivery predictability by 30%."
+      ]
+    },
+    {
+      "name": "Atlas Commerce",
+      "position": "Senior Full Stack Engineer",
+      "url": "https://atlas-commerce.example.com",
+      "startDate": "2020-05-01",
+      "endDate": "2023-07-31",
+      "summary": "Development and scaling of a multi-tenant commerce platform serving retailers across North America and Europe.",
+      "highlights": [
+        "Built checkout and inventory services with TypeScript, NestJS, and PostgreSQL that processed more than 2 million orders per year.",
+        "Redesigned the React storefront architecture, improving Largest Contentful Paint by 45% and increasing mobile conversion by 12%.",
+        "Implemented event-driven order processing with Kafka, sustaining peak traffic of 4,000 events per second with 99.95% availability.",
+        "Introduced contract, integration, and end-to-end testing that reduced production regressions by 40% over 12 months.",
+        "Partnered with product and design to deliver 18 customer-facing features, contributing to a 22% increase in annual recurring revenue."
+      ]
+    },
+    {
+      "name": "BrightPath Financial",
+      "position": "Full Stack Engineer",
+      "url": "https://brightpath-financial.example.com",
+      "startDate": "2018-02-01",
+      "endDate": "2020-04-30",
+      "summary": "Modernization of secure financial workflows, internal operations tools, and customer-facing web applications.",
+      "highlights": [
+        "Developed secure APIs with Java and Spring Boot supporting more than 600,000 monthly account and payment operations.",
+        "Automated reconciliation workflows that saved operations teams approximately 35 hours per week and reduced manual errors by 70%.",
+        "Migrated critical Angular modules to a modern component architecture, reducing initial page load time from 5.2 to 2.8 seconds.",
+        "Implemented audit logging and role-based access controls across 14 services, helping the platform pass two compliance reviews without major findings."
+      ]
+    },
+    {
+      "name": "PixelForge Studio",
+      "position": "Software Developer",
+      "url": "https://pixelforge-studio.example.com",
+      "startDate": "2016-01-01",
+      "endDate": "2018-01-31",
+      "summary": "Delivery of responsive web products and custom business applications for startups and small companies.",
+      "highlights": [
+        "Delivered 12 production web applications using JavaScript, React, Node.js, and MySQL for clients in retail, logistics, and education.",
+        "Created reusable UI and API foundations that shortened average project setup time by 40% across a team of 6 developers.",
+        "Improved automated test coverage from 35% to 78% on three core products, reducing recurring support incidents by 25%.",
+        "Collaborated directly with clients to translate business requirements into iterative releases with a 95% on-time delivery rate."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Lakeside Institute of Technology",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Science",
+      "startDate": "2011-09-01",
+      "endDate": "2015-06-01"
+    },
+    {
+      "institution": "Cloud Engineering Academy",
+      "area": "Distributed Systems and Cloud Architecture",
+      "studyType": "Professional Program",
+      "startDate": "2021-03-01",
+      "endDate": "2021-11-01"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "AWS Certified Solutions Architect – Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2024-03-01"
+    },
+    {
+      "name": "Professional Scrum Master I",
+      "issuer": "Scrum.org",
+      "date": "2023-06-01"
+    },
+    {
+      "name": "Oracle Certified Professional: Java SE Developer",
+      "issuer": "Oracle",
+      "date": "2022-10-01"
+    },
+    {
+      "name": "Kubernetes Application Developer",
+      "issuer": "Cloud Native Computing Foundation",
+      "date": "2022-02-01"
+    },
+    {
+      "name": "Meta Front-End Developer Professional Certificate",
+      "issuer": "Meta",
+      "date": "2021-08-01"
+    },
+    {
+      "name": "Secure Software Development Fundamentals",
+      "issuer": "Open Security Academy",
+      "date": "2020-09-01"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Backend Development",
+      "level": "Advanced",
+      "keywords": [
+        "TypeScript",
+        "Node.js",
+        "NestJS",
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "GraphQL",
+        "Microservices",
+        "Event-Driven Architecture"
+      ]
+    },
+    {
+      "name": "Frontend Development",
+      "level": "Advanced",
+      "keywords": [
+        "React",
+        "Next.js",
+        "Angular",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Accessibility"
+      ]
+    },
+    {
+      "name": "Mobile Development",
+      "level": "Intermediate",
+      "keywords": [
+        "React Native",
+        "Expo",
+        "Android",
+        "iOS",
+        "Offline-First Architecture",
+        "Push Notifications"
+      ]
+    },
+    {
+      "name": "Data and Messaging",
+      "level": "Advanced",
+      "keywords": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Kafka",
+        "Elasticsearch",
+        "Data Modeling"
+      ]
+    },
+    {
+      "name": "Cloud and DevOps",
+      "level": "Advanced",
+      "keywords": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "GitHub Actions",
+        "CI/CD",
+        "Observability",
+        "Infrastructure as Code"
+      ]
+    },
+    {
+      "name": "Architecture and Leadership",
+      "level": "Advanced",
+      "keywords": [
+        "System Design",
+        "Technical Leadership",
+        "Domain-Driven Design",
+        "Cloud Architecture",
+        "Agile Delivery",
+        "Technical Roadmaps",
+        "Team Mentoring",
+        "Product Strategy"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Professional Working Proficiency"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PulseOps",
+      "startDate": "2024-01-01",
+      "description": "Open-source observability platform that unifies application metrics, traces, and deployment events for engineering teams.",
+      "url": "https://pulseops.example.com",
+      "highlights": [
+        "Designed a multi-tenant ingestion pipeline capable of processing 8 million telemetry events per day.",
+        "Built real-time dashboards with React, WebSockets, TimescaleDB, and OpenTelemetry.",
+        "Implemented configurable alerts that reduced mean time to detection by 35% in pilot teams.",
+        "Packaged local and cloud deployments with Docker, Kubernetes, and Terraform.",
+        "Grew the project to 1,200+ GitHub stars and 25 external contributors."
+      ]
+    },
+    {
+      "name": "RouteFlow",
+      "startDate": "2022-04-01",
+      "description": "Delivery planning and driver coordination platform for regional logistics operators.",
+      "url": "https://routeflow.example.com",
+      "highlights": [
+        "Built web and mobile applications with Next.js, React Native, and Expo.",
+        "Developed route optimization services that reduced average delivery distance by 16% in simulated fleets.",
+        "Added offline synchronization for drivers operating in areas with limited connectivity.",
+        "Implemented role-based dashboards for dispatchers, drivers, and operations managers."
+      ]
+    },
+    {
+      "name": "Ledgerly",
+      "description": "Personal finance application focused on privacy, automated categorization, and clear spending insights.",
+      "url": "https://ledgerly.example.com",
+      "highlights": [
+        "Created a secure API with Spring Boot, PostgreSQL, and OAuth 2.0.",
+        "Built rules-based transaction categorization with 92% accuracy on the test dataset.",
+        "Implemented encrypted data exports and configurable retention policies.",
+        "Reached 5,000+ registered demo users during a six-month public beta."
+      ]
+    },
+    {
+      "name": "DevPath",
+      "description": "Interactive learning platform for software engineers preparing for system design interviews.",
+      "url": "https://devpath.example.com",
+      "highlights": [
+        "Created 40+ interactive architecture exercises covering scalability, reliability, and data modeling.",
+        "Built collaborative diagrams and feedback workflows with React, Node.js, and WebSockets.",
+        "Introduced progress analytics and adaptive recommendations that increased course completion by 28%.",
+        "Supported more than 10,000 practice sessions during the first year."
+      ]
+    }
+  ],
+  "interests": [
+    {
+      "name": "Software Architecture",
+      "keywords": [
+        "Distributed Systems",
+        "Scalability",
+        "Reliability Engineering"
+      ]
+    },
+    {
+      "name": "Developer Experience",
+      "keywords": [
+        "Open Source",
+        "Engineering Productivity",
+        "Technical Writing"
+      ]
+    },
+    {
+      "name": "Applied Artificial Intelligence",
+      "keywords": [
+        "Generative AI",
+        "Intelligent Automation",
+        "Responsible AI"
+      ]
+    }
+  ]
+}

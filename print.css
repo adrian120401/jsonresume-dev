@@ -1,0 +1,305 @@
+@page {
+  size: A4;
+  margin: 10mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  html,
+  body {
+    width: auto;
+    min-height: auto;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  body {
+    font-size: 10.1pt;
+    line-height: 1.43;
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  p,
+  li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .sc-flkahu,
+  .PtRBV {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    color: #1f2937 !important;
+    line-height: 1.43 !important;
+  }
+
+  .sc-bNShyZ,
+  .fFGsDJ {
+    margin-bottom: 16pt !important;
+    padding-bottom: 12pt !important;
+    border-bottom: 1.5pt solid #d1d5db !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .sc-duKOXo,
+  .hHqSYz {
+    margin-bottom: 6pt !important;
+    font-size: 29pt !important;
+    line-height: 1.1 !important;
+    letter-spacing: 0 !important;
+  }
+
+  .sc-cHijrb,
+  .jNmzUH {
+    margin-bottom: 9pt !important;
+    font-size: 8.7pt !important;
+    line-height: 1.35 !important;
+    letter-spacing: 0.35pt !important;
+  }
+
+  .resume-contact,
+  .sc-kcLKEh,
+  .gXmaIX {
+    justify-content: flex-start !important;
+    gap: 4pt 8pt !important;
+    margin: 0 !important;
+    font-size: 8.8pt !important;
+    line-height: 1.35 !important;
+  }
+
+  .resume-contact a,
+  .sc-eoaQPq a,
+  .bsbbfD a {
+    color: #374151 !important;
+    border-bottom: 0 !important;
+  }
+
+  .sc-QIYgV,
+  .hGaCUe {
+    margin: 10pt 0 0 0 !important;
+    color: #374151 !important;
+    font-size: 9.6pt !important;
+    line-height: 1.45 !important;
+  }
+
+  .resume-section,
+  .sc-bRKDuR,
+  .lbEOJK {
+    margin-bottom: 11pt !important;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  .sc-cxBFFk,
+  .kgLkLm {
+    margin: 14pt 0 9pt 0 !important;
+    padding-bottom: 4pt !important;
+    border-bottom: 0.75pt solid #d1d5db !important;
+    color: #4b5563 !important;
+    font-size: 8.3pt !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0.7pt !important;
+    position: static !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .sc-cxBFFk::after,
+  .kgLkLm::after {
+    content: none !important;
+    display: none !important;
+  }
+
+  .resume-section > .sc-enXOiP,
+  .resume-section > .iJEkyT,
+  .resume-section > .sc-diLodP,
+  .resume-section > .flrHFw,
+  .resume-section > .sc-ePASVD > .sc-ePaTMg,
+  .resume-section > .bqBksw > .bnnxul {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .sc-enXOiP,
+  .iJEkyT {
+    padding: 9.5pt 0 !important;
+    border-bottom: 0.75pt solid #e5e7eb !important;
+  }
+
+  .sc-enXOiP:last-child,
+  .iJEkyT:last-child {
+    padding-bottom: 0 !important;
+    border-bottom: none !important;
+  }
+
+  .sc-fUQvHe,
+  .ihlWya {
+    display: grid !important;
+    grid-template-columns: 1fr auto !important;
+    gap: 10pt !important;
+    margin-bottom: 4pt !important;
+    align-items: baseline !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .sc-kZyiuq,
+  .bBZgvk {
+    margin: 0 !important;
+    color: #111827 !important;
+    font-size: 12pt !important;
+    line-height: 1.24 !important;
+    letter-spacing: 0 !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .sc-efUxvT,
+  .hwUjmi {
+    margin-top: 2pt !important;
+    color: #6b7280 !important;
+    font-size: 9.5pt !important;
+    line-height: 1.32 !important;
+  }
+
+  .sc-gnVZno,
+  .kolJon,
+  .resume-date-range {
+    color: #6b7280 !important;
+    font-size: 8.4pt !important;
+    line-height: 1.3 !important;
+    letter-spacing: 0 !important;
+    white-space: nowrap !important;
+  }
+
+  .sc-kJNXNN,
+  .bgrcRn {
+    margin: 4.5pt 0 !important;
+    color: #4b5563 !important;
+    font-size: 9.3pt !important;
+    line-height: 1.4 !important;
+  }
+
+  .sc-kcoZcm,
+  .hoqTkU,
+  .pdf-highlights {
+    margin: 4.5pt 0 0 0 !important;
+    padding-left: 0 !important;
+  }
+
+  .sc-kcoZcm li,
+  .hoqTkU li,
+  .pdf-highlight-line {
+    position: relative !important;
+    padding-left: 12pt !important;
+    margin: 2.2pt 0 !important;
+    color: #4b5563 !important;
+    font-size: 9.2pt !important;
+    line-height: 1.38 !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .sc-kcoZcm li::before,
+  .hoqTkU li::before,
+  .pdf-highlight-line::before {
+    content: '' !important;
+    position: absolute !important;
+    left: -12pt !important;
+    top: 0.66em !important;
+    width: 7pt !important;
+    height: 0 !important;
+    border-top: 0.55pt solid #9ca3af !important;
+    color: #6b7280 !important;
+  }
+
+  .pdf-highlight-line::before {
+    left: 0 !important;
+  }
+
+  .sc-diLodP,
+  .flrHFw {
+    padding: 7pt 0 !important;
+    border-bottom: 0.75pt solid #e5e7eb !important;
+  }
+
+  .sc-diLodP:last-child,
+  .flrHFw:last-child {
+    border-bottom: none !important;
+  }
+
+  .sc-fqMPVk,
+  .hqIESs {
+    margin: 0 0 3pt 0 !important;
+    color: #111827 !important;
+    font-size: 10.7pt !important;
+    line-height: 1.24 !important;
+    letter-spacing: 0 !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .sc-jMEOvJ,
+  .iKHWsW {
+    margin-bottom: 2pt !important;
+    color: #4b5563 !important;
+    font-size: 9.2pt !important;
+    line-height: 1.32 !important;
+  }
+
+  .sc-tIUve,
+  .iOHEGa {
+    color: #6b7280 !important;
+    font-size: 8.4pt !important;
+    line-height: 1.3 !important;
+  }
+
+  .sc-ePASVD,
+  .bqBksw {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 7pt !important;
+    margin-top: 8pt !important;
+  }
+
+  .sc-ePaTMg,
+  .bnnxul {
+    padding: 8pt !important;
+    background: #ffffff !important;
+    border: 0.75pt solid #d1d5db !important;
+    border-radius: 1pt !important;
+  }
+
+  .sc-bURucN,
+  .fXSMFD {
+    margin: 0 0 4pt 0 !important;
+    color: #111827 !important;
+    font-size: 8.4pt !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0.2pt !important;
+  }
+
+  .sc-jEuGLi,
+  .ivScVE {
+    color: #6b7280 !important;
+    font-size: 8.5pt !important;
+    line-height: 1.35 !important;
+  }
+}
