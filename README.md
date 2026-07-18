@@ -22,6 +22,7 @@ git --version
 
 - `resume.json`: English resume content.
 - `resume-es.json`: Spanish resume content.
+- `resume.template.json`: annotated template with placeholders to start a resume from scratch.
 - `print.css`: print styles applied when generating PDFs.
 - `export-html.js`: loads the corresponding JSON file and generates the HTML.
 - `export-pdf.js`: opens the HTML with Puppeteer, applies `print.css`, and generates an A4 PDF.
@@ -52,6 +53,17 @@ Dates should preferably use the ISO format:
 If a job or project is ongoing, you can omit `endDate`.
 
 Before generating the resume, make sure the edited file contains valid JSON: properties and text must use double quotes, and there must be no comma after the last item in an object or array.
+
+## Content guidelines
+
+These guidelines follow the "Resumes and Cover Letters" guide from Harvard's Mignone Center for Career Success. A `resume.template.json` file with annotated placeholders is included as a starting point if you want to write your resume from scratch.
+
+- Start every `highlights` entry with a strong action verb (e.g. "Led", "Built", "Reduced") instead of describing a duty.
+- Do not use personal pronouns ("I", "my"). Write each highlight as a phrase, not a full sentence: "Led a team of 9 engineers...", not "I led a team...".
+- Quantify results whenever possible (percentages, time saved, users served, revenue impact).
+- List entries within `work`, `education`, and `projects` in reverse chronological order (most recent first) and avoid gaps between dates.
+- Do not include a photo, age, or gender anywhere in the resume.
+- Aim for one page; two pages at most for very senior profiles. Being selective about which highlights and projects to include matters more than listing everything.
 
 ## Install dependencies
 
@@ -292,6 +304,7 @@ git --version
 
 - `resume.json`: contenido del currículum en inglés.
 - `resume-es.json`: contenido del currículum en español.
+- `resume.template.json`: plantilla anotada con placeholders para empezar un currículum desde cero.
 - `print.css`: estilos de impresión aplicados al generar los PDF.
 - `export-html.js`: carga el JSON correspondiente y genera el HTML.
 - `export-pdf.js`: abre el HTML con Puppeteer, aplica `print.css` y genera el PDF en formato A4.
@@ -322,6 +335,17 @@ Las fechas deben escribirse preferentemente en formato ISO:
 Si un trabajo o proyecto continúa actualmente, se puede omitir `endDate`.
 
 Antes de generar el CV, asegúrate de que el archivo editado sea JSON válido: las propiedades y textos deben usar comillas dobles, y no debe haber una coma después del último elemento de un objeto o lista.
+
+## Recomendaciones de contenido
+
+Estas recomendaciones siguen la guía "Resumes and Cover Letters" del Mignone Center for Career Success de Harvard. Se incluye un archivo `resume.template.json` con placeholders anotados como punto de partida si querés escribir tu currículum desde cero.
+
+- Empezá cada elemento de `highlights` con un verbo de acción fuerte (por ejemplo "Lideré", "Construí", "Reduje") en lugar de describir una responsabilidad.
+- Redactá cada highlight como una frase de logro, no como una oración narrativa completa: usá el verbo conjugado directamente ("Lideré un equipo de 9 ingenieros..."), sin agregar el pronombre explícito "Yo".
+- Cuantificá los resultados siempre que sea posible (porcentajes, tiempo ahorrado, usuarios alcanzados, impacto en ingresos).
+- Ordená las entradas de `work`, `education` y `projects` de forma cronológica inversa (la más reciente primero) y evitá huecos entre fechas.
+- No incluyas foto, edad ni género en ningún lugar del currículum.
+- Apuntá a una página; dos como máximo para perfiles muy senior. Elegir bien qué logros y proyectos incluir importa más que listarlos todos.
 
 ## Instalar las dependencias
 
