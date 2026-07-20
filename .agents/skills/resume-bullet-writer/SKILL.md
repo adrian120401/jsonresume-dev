@@ -361,6 +361,14 @@ Every bullet should have:
 - ✅ Reads as an achievement, not a duty
 - ✅ Relevant to target role
 
+## Harvard Style Rules
+
+Additional rules from Harvard's Mignone Center for Career Success "Resumes and Cover Letters" guide, not covered above:
+
+- **No personal pronouns.** Never write "I led...", "I built...", "my team...". Start directly with the conjugated/past-tense verb: "Led...", "Built...". The subject is implied by the resume format itself.
+- **Phrase, not sentence.** A bullet is a fragment describing an achievement, not a narrative sentence. Avoid connecting clauses with "and then", "which resulted in me being able to"; prefer compact phrasing joined by commas or "by").
+- **No photo, age, or gender.** Never suggest adding a photo, birthdate, age, or gender to a resume, regardless of what's common in the user's country or industry.
+
 ## Output Format
 
 When rewriting bullets, provide:

@@ -1,0 +1,104 @@
+{
+  "basics": {
+    "name": "Your Name",
+    "label": "Your target role (e.g. Senior Backend Engineer)",
+    "image": "",
+    "email": "you@example.com",
+    "phone": "+1 000-000-0000",
+    "url": "https://yourwebsite.example.com",
+    "summary": "2-4 sentences: years of experience, core expertise, and the outcomes you drive. Avoid personal pronouns and buzzwords without substance.",
+    "location": {
+      "city": "Your City",
+      "countryCode": "US",
+      "region": "Your Region or State"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "your-username",
+        "url": "https://www.linkedin.com/in/your-username"
+      },
+      {
+        "network": "GitHub",
+        "username": "your-username",
+        "url": "https://github.com/your-username"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Most recent employer",
+      "position": "Your title there",
+      "url": "https://employer.example.com",
+      "startDate": "YYYY-MM-01",
+      "summary": "One sentence describing the team, product, or scope you owned.",
+      "highlights": [
+        "Action verb + what you did + quantifiable result (e.g. 'Reduced page load time by 40% (from 5s to 3s)'). No personal pronouns; write it as a phrase, not a full sentence.",
+        "Second highlight following the same formula. Keep 2-3 highlights per role and prioritize the highest-impact ones.",
+        "Third highlight if it adds a distinct, high-impact result. Cut anything that only restates a duty without a result."
+      ]
+    },
+    {
+      "name": "Previous employer (reverse chronological order, no date gaps)",
+      "position": "Your title there",
+      "url": "https://previous-employer.example.com",
+      "startDate": "YYYY-MM-01",
+      "endDate": "YYYY-MM-28",
+      "summary": "One sentence describing the team, product, or scope you owned.",
+      "highlights": [
+        "Action verb + what you did + quantifiable result.",
+        "Second highlight following the same formula."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Your institution",
+      "area": "Field of study",
+      "studyType": "Degree type (e.g. Bachelor of Science)",
+      "startDate": "YYYY-MM-01",
+      "endDate": "YYYY-MM-01"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Certificate name (include only the most relevant/recent; 3-4 max)",
+      "issuer": "Issuing organization",
+      "date": "YYYY-MM-01"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Category name (e.g. Backend Development)",
+      "level": "Advanced | Intermediate | Beginner",
+      "keywords": [
+        "List only skills relevant to your target role; avoid listing every tool you've ever touched"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Language name",
+      "fluency": "Native | Professional Working Proficiency | Conversational"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project name",
+      "startDate": "YYYY-MM-01",
+      "description": "One sentence describing what the project does and who it's for.",
+      "url": "https://project.example.com",
+      "highlights": [
+        "Action verb + what you built + quantifiable result or scale (e.g. 'Built pipeline processing 1M+ events per day'). Keep 2-3 highlights and be selective; a resume should fit 1 page (2 max for very senior profiles)."
+      ]
+    }
+  ],
+  "interests": [
+    {
+      "name": "Interest category",
+      "keywords": [
+        "Optional section; only include if it adds relevant context"
+      ]
+    }
+  ]
+}
